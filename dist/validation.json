@@ -27,5 +27,5 @@
   "intervalNote": "Paired game bootstrap; games are correlated, so interval is descriptive and may be optimistic.",
   "playoffCalibration": "Not backtested for playoff-event probabilities. Game-level results do not establish playoff-odds calibration.",
   "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "sourceSha256": "6909e8525645b6f7690840bd0c7a68587161ca355d3d276183690ce172ef70fa"
+  "sourceSha256": "c9a20ef264c56b7e508a59d291711650e37bb3036ef993c16bdea1f0eef9f2a5"
 }
