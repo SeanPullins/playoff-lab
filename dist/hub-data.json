@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:55:07.629242+00:00",
+  "updated": "2026-12-09T21:26:24.677808+00:00",
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster?season=2026",
   "players": [
     {
@@ -486,7 +486,7 @@
   "statistics": {
     "BUF": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/buf/statistics?season=2026",
-      "checked": "2026-12-09T04:55:08.824657+00:00",
+      "checked": "2026-12-09T21:26:24.788745+00:00",
       "passingYPG": 224.75,
       "rushingYPG": 147.6,
       "yardsPerRush": 4.6,
@@ -497,7 +497,7 @@
     },
     "MIA": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.686143+00:00",
+      "checked": "2026-12-09T21:26:24.767068+00:00",
       "passingYPG": 160.75,
       "rushingYPG": 103.8,
       "yardsPerRush": 4.2,
@@ -508,7 +508,7 @@
     },
     "NE": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.680569+00:00",
+      "checked": "2026-12-09T21:26:24.760329+00:00",
       "passingYPG": 227.66667,
       "rushingYPG": 119.3,
       "yardsPerRush": 4.2,
@@ -519,7 +519,7 @@
     },
     "NYJ": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyj/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.690279+00:00",
+      "checked": "2026-12-09T21:26:24.787411+00:00",
       "passingYPG": 209.58333,
       "rushingYPG": 108.0,
       "yardsPerRush": 4.0,
@@ -530,7 +530,7 @@
     },
     "BAL": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/bal/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.696766+00:00",
+      "checked": "2026-12-09T21:26:24.781273+00:00",
       "passingYPG": 211.83333,
       "rushingYPG": 128.4,
       "yardsPerRush": 4.6,
@@ -541,7 +541,7 @@
     },
     "CIN": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cin/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.699991+00:00",
+      "checked": "2026-12-09T21:26:24.785655+00:00",
       "passingYPG": 283.58334,
       "rushingYPG": 81.8,
       "yardsPerRush": 3.7,
@@ -552,7 +552,7 @@
     },
     "CLE": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.721430+00:00",
+      "checked": "2026-12-09T21:26:24.986359+00:00",
       "passingYPG": 218.25,
       "rushingYPG": 101.8,
       "yardsPerRush": 4.0,
@@ -563,7 +563,7 @@
     },
     "PIT": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/pit/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.725729+00:00",
+      "checked": "2026-12-09T21:26:24.861416+00:00",
       "passingYPG": 200.16667,
       "rushingYPG": 108.3,
       "yardsPerRush": 4.4,
@@ -574,7 +574,7 @@
     },
     "HOU": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/hou/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.762466+00:00",
+      "checked": "2026-12-09T21:26:24.884023+00:00",
       "passingYPG": 256.91666,
       "rushingYPG": 90.4,
       "yardsPerRush": 3.6,
@@ -585,7 +585,7 @@
     },
     "IND": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.750283+00:00",
+      "checked": "2026-12-09T21:26:24.877994+00:00",
       "passingYPG": 166.16667,
       "rushingYPG": 119.6,
       "yardsPerRush": 4.3,
@@ -596,7 +596,7 @@
     },
     "JAX": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/jax/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.761019+00:00",
+      "checked": "2026-12-09T21:26:24.860418+00:00",
       "passingYPG": 235.83333,
       "rushingYPG": 111.9,
       "yardsPerRush": 4.0,
@@ -607,7 +607,7 @@
     },
     "TEN": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ten/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.788554+00:00",
+      "checked": "2026-12-09T21:26:24.848442+00:00",
       "passingYPG": 195.16667,
       "rushingYPG": 105.5,
       "yardsPerRush": 4.1,
@@ -618,7 +618,7 @@
     },
     "DEN": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/den/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.793482+00:00",
+      "checked": "2026-12-09T21:26:24.937856+00:00",
       "passingYPG": 190.58333,
       "rushingYPG": 96.8,
       "yardsPerRush": 3.6,
@@ -629,7 +629,7 @@
     },
     "KC": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/kc/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.833078+00:00",
+      "checked": "2026-12-09T21:26:25.026105+00:00",
       "passingYPG": 259.08334,
       "rushingYPG": 125.0,
       "yardsPerRush": 4.7,
@@ -640,7 +640,7 @@
     },
     "LAC": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lac/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.816430+00:00",
+      "checked": "2026-12-09T21:26:24.933628+00:00",
       "passingYPG": 166.41667,
       "rushingYPG": 120.1,
       "yardsPerRush": 4.2,
@@ -651,7 +651,7 @@
     },
     "LV": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.810833+00:00",
+      "checked": "2026-12-09T21:26:25.039991+00:00",
       "passingYPG": 234.33333,
       "rushingYPG": 76.9,
       "yardsPerRush": 3.0,
@@ -662,7 +662,7 @@
     },
     "DAL": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/dal/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.853053+00:00",
+      "checked": "2026-12-09T21:26:25.048779+00:00",
       "passingYPG": 265.0,
       "rushingYPG": 108.5,
       "yardsPerRush": 4.0,
@@ -673,7 +673,7 @@
     },
     "NYG": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.855775+00:00",
+      "checked": "2026-12-09T21:26:25.052366+00:00",
       "passingYPG": 223.58333,
       "rushingYPG": 107.3,
       "yardsPerRush": 3.9,
@@ -684,7 +684,7 @@
     },
     "PHI": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/phi/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.873787+00:00",
+      "checked": "2026-12-09T21:26:25.180131+00:00",
       "passingYPG": 175.75,
       "rushingYPG": 90.3,
       "yardsPerRush": 3.9,
@@ -695,7 +695,7 @@
     },
     "WSH": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/wsh/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.866413+00:00",
+      "checked": "2026-12-09T21:26:25.053148+00:00",
       "passingYPG": 212.0,
       "rushingYPG": 116.2,
       "yardsPerRush": 4.3,
@@ -706,7 +706,7 @@
     },
     "CHI": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/chi/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.885241+00:00",
+      "checked": "2026-12-09T21:26:25.109808+00:00",
       "passingYPG": 239.5,
       "rushingYPG": 138.2,
       "yardsPerRush": 4.3,
@@ -717,7 +717,7 @@
     },
     "DET": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/det/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.901201+00:00",
+      "checked": "2026-12-09T21:26:25.113730+00:00",
       "passingYPG": 262.08334,
       "rushingYPG": 138.2,
       "yardsPerRush": 4.6,
@@ -728,7 +728,7 @@
     },
     "GB": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/gb/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.904628+00:00",
+      "checked": "2026-12-09T21:26:25.163414+00:00",
       "passingYPG": 266.25,
       "rushingYPG": 67.9,
       "yardsPerRush": 3.1,
@@ -739,7 +739,7 @@
     },
     "MIN": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/min/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.984751+00:00",
+      "checked": "2026-12-09T21:26:25.160234+00:00",
       "passingYPG": 189.16667,
       "rushingYPG": 107.5,
       "yardsPerRush": 4.0,
@@ -750,7 +750,7 @@
     },
     "ATL": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/atl/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.946374+00:00",
+      "checked": "2026-12-09T21:26:25.118956+00:00",
       "passingYPG": 195.58333,
       "rushingYPG": 130.1,
       "yardsPerRush": 4.6,
@@ -761,7 +761,7 @@
     },
     "CAR": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/car/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.939000+00:00",
+      "checked": "2026-12-09T21:26:25.192787+00:00",
       "passingYPG": 252.91667,
       "rushingYPG": 108.7,
       "yardsPerRush": 4.4,
@@ -772,7 +772,7 @@
     },
     "NO": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/no/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.956760+00:00",
+      "checked": "2026-12-09T21:26:25.181124+00:00",
       "passingYPG": 210.41667,
       "rushingYPG": 105.3,
       "yardsPerRush": 4.0,
@@ -783,7 +783,7 @@
     },
     "TB": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/tb/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.951285+00:00",
+      "checked": "2026-12-09T21:26:25.188631+00:00",
       "passingYPG": 161.66667,
       "rushingYPG": 154.6,
       "yardsPerRush": 4.9,
@@ -794,7 +794,7 @@
     },
     "ARI": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ari/statistics?season=2026",
-      "checked": "2026-12-09T04:55:07.980230+00:00",
+      "checked": "2026-12-09T21:26:25.240525+00:00",
       "passingYPG": 200.23077,
       "rushingYPG": 104.5,
       "yardsPerRush": 4.1,
@@ -805,7 +805,7 @@
     },
     "LAR": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lar/statistics?season=2026",
-      "checked": "2026-12-09T04:55:08.020710+00:00",
+      "checked": "2026-12-09T21:26:25.278633+00:00",
       "passingYPG": 229.83333,
       "rushingYPG": 142.3,
       "yardsPerRush": 4.7,
@@ -816,7 +816,7 @@
     },
     "SF": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/sf/statistics?season=2026",
-      "checked": "2026-12-09T04:55:08.009315+00:00",
+      "checked": "2026-12-09T21:26:25.278036+00:00",
       "passingYPG": 255.75,
       "rushingYPG": 135.5,
       "yardsPerRush": 4.8,
@@ -827,7 +827,7 @@
     },
     "SEA": {
       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/sea/statistics?season=2026",
-      "checked": "2026-12-09T04:55:08.010240+00:00",
+      "checked": "2026-12-09T21:26:25.246566+00:00",
       "passingYPG": 204.83333,
       "rushingYPG": 122.2,
       "yardsPerRush": 4.1,
