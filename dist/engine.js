@@ -33,7 +33,7 @@ function sampleMargin(homeChance, outcome, quantile) {
  const points = 7.2 * Math.log1p(quantile / ((1 - winnerChance) * (1 - quantile)));
  return (outcome === 1 ? 1 : -1) * Math.max(1, Math.round(points));
 }
-function simulate(data,picks={},N=10000,focus='CLE',seed=14721){
+function simulate(data,picks={},N=10000,focus='CLE',seed=14721,includeCurrent=true){
  let state=seed>>>0;const random=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296};const normal=()=>Math.sqrt(-2*Math.log(Math.max(1e-9,random())))*Math.cos(2*Math.PI*random());
  const gs=data.games.map(g=>({...g,hi:IX[g.h],ai:IX[g.a]})),future=gs.filter(g=>!g.done),schedule=TEAMS.map((_,i)=>gs.filter(g=>g.hi===i||g.ai===i).map(g=>g.hi===i?g.ai:g.hi));
  const base=TEAMS.map(()=>({w:0,l:0,t:0}));gs.filter(g=>g.done).forEach(g=>{if(g.hs===g.as_){base[g.hi].t++;base[g.ai].t++}else{base[g.hs>g.as_?g.hi:g.ai].w++;base[g.hs>g.as_?g.ai:g.hi].l++}});
@@ -46,7 +46,8 @@ function simulate(data,picks={},N=10000,focus='CLE',seed=14721){
   }
   let q=qualify(ctx);q.selected.forEach(t=>out[t].play++);q.division.forEach(t=>out[t].division++);q.byes.forEach(t=>out[t].bye++);out.forEach((r,i)=>{const wins=ctx.w[i]-tieCounts[i]/2;r.wins+=wins;r.seeds[q.seeds[i]]++;r.records[wins]++;if(!tieCounts[i]){r.noTieRecords[ctx.w[i]]++;if(q.seeds[i])r.noTiePlayoffs[ctx.w[i]]++}});let qualified=q.selected.includes(IX[focus]);outcomes.forEach((v,i)=>{impact[i].counts[v]++;if(qualified)impact[i].qualified[v]++});fallbacks+=ctx.fallbacks;
  }
- return {N,focus,base:Object.fromEntries(TEAMS.map((t,i)=>[t,base[i]])),result:Object.fromEntries(TEAMS.map((t,i)=>[t,out[i]])),impact:Object.fromEntries(future.map((g,i)=>[g.id,impact[i]])),fallbacks};
+ const currentSeeds=includeCurrent?Object.fromEntries(Object.entries(simulate({...data,games:data.games.filter(g=>g.done)},{},1,focus,seed,false).result).map(([t,r])=>[t,r.seeds.findIndex((v,i)=>i>0&&v>0)>0?r.seeds.findIndex((v,i)=>i>0&&v>0):null])):null;
+ return {N,focus,currentSeeds,base:Object.fromEntries(TEAMS.map((t,i)=>[t,base[i]])),result:Object.fromEntries(TEAMS.map((t,i)=>[t,out[i]])),impact:Object.fromEntries(future.map((g,i)=>[g.id,impact[i]])),fallbacks};
 }
 if(typeof self!=='undefined'&&typeof document==='undefined')onmessage=e=>{try{postMessage({...simulate(e.data.data,e.data.picks,e.data.N,e.data.focus),version:e.data.version,kind:e.data.kind})}catch(err){postMessage({error:err.message,version:e.data.version})}};
 if(typeof module!=='undefined')module.exports={sampleMargin,simulate,selectBest,qualify,GROUPS,TEAMS,IX};
