@@ -47,7 +47,8 @@ function simulate(data,picks={},N=10000,focus='CLE',seed=14721,includeCurrent=tr
   let q=qualify(ctx);q.selected.forEach(t=>out[t].play++);q.division.forEach(t=>out[t].division++);q.byes.forEach(t=>out[t].bye++);out.forEach((r,i)=>{const wins=ctx.w[i]-tieCounts[i]/2;r.wins+=wins;r.seeds[q.seeds[i]]++;r.records[wins]++;if(!tieCounts[i]){r.noTieRecords[ctx.w[i]]++;if(q.seeds[i])r.noTiePlayoffs[ctx.w[i]]++}});let qualified=q.selected.includes(IX[focus]);outcomes.forEach((v,i)=>{impact[i].counts[v]++;if(qualified)impact[i].qualified[v]++});fallbacks+=ctx.fallbacks;
  }
  const currentSeeds=includeCurrent?Object.fromEntries(Object.entries(simulate({...data,games:data.games.filter(g=>g.done)},{},1,focus,seed,false).result).map(([t,r])=>[t,r.seeds.findIndex((v,i)=>i>0&&v>0)>0?r.seeds.findIndex((v,i)=>i>0&&v>0):null])):null;
- return {N,focus,currentSeeds,base:Object.fromEntries(TEAMS.map((t,i)=>[t,base[i]])),result:Object.fromEntries(TEAMS.map((t,i)=>[t,out[i]])),impact:Object.fromEntries(future.map((g,i)=>[g.id,impact[i]])),fallbacks};
+ const scenarioSeeds=includeCurrent&&Object.keys(picks).length?Object.fromEntries(Object.entries(simulate({...data,games:data.games.filter(g=>g.done||[0,.5,1].includes(picks[g.id]))},picks,1,focus,seed,false).result).map(([t,r])=>[t,r.seeds.findIndex((v,i)=>i>0&&v>0)>0?r.seeds.findIndex((v,i)=>i>0&&v>0):null])):currentSeeds;
+ return {N,focus,currentSeeds,scenarioSeeds,base:Object.fromEntries(TEAMS.map((t,i)=>[t,base[i]])),result:Object.fromEntries(TEAMS.map((t,i)=>[t,out[i]])),impact:Object.fromEntries(future.map((g,i)=>[g.id,impact[i]])),fallbacks};
 }
 if(typeof self!=='undefined'&&typeof document==='undefined')onmessage=e=>{try{postMessage({...simulate(e.data.data,e.data.picks,e.data.N,e.data.focus),version:e.data.version,kind:e.data.kind})}catch(err){postMessage({error:err.message,version:e.data.version})}};
 if(typeof module!=='undefined')module.exports={sampleMargin,simulate,selectBest,qualify,GROUPS,TEAMS,IX};
